@@ -1319,7 +1319,7 @@ class OCRApp(QMainWindow):
                 return
             file_path, _ = QFileDialog.getOpenFileName(
                 self, "Open File", "",
-                "Images, PDF or session (*.png *.jpg *.jpeg *.tif *.tiff *.pdf *{SESSION_EXTENSION});;"
+                f"Images, PDF or session (*.png *.jpg *.jpeg *.tif *.tiff *.pdf *{SESSION_EXTENSION});;"
                 "Images/PDF (*.png *.jpg *.jpeg *.tif *.tiff *.pdf);;"
                 f"Tamil OCR session (*{SESSION_EXTENSION})"
             )
